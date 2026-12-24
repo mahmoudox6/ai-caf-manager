@@ -1,0 +1,126 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1788697,
+   "samples": 25,
+   "shape": {
+    "heading": [
+     71,
+     12,
+     9,
+     5
+    ],
+    "media": [
+     25,
+     33,
+     54,
+     28
+    ],
+    "action": [
+     83,
+     13,
+     16,
+     4
+    ],
+    "rhythm": [],
+    "tones": [
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "accent": null
+   },
+   "controls": 18,
+   "findings": [
+    {
+     "level": "review",
+     "code": "font",
+     "where": "page",
+     "what": "Fonts still loading. Compare with the final type."
+    },
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 500. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 5377,
+   "image": "desktop.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 5598
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1789885,
+   "samples": 14,
+   "shape": {
+    "heading": [
+     4,
+     9,
+     92,
+     4
+    ],
+    "media": [
+     8,
+     51,
+     83,
+     24
+    ],
+    "action": [
+     16,
+     19,
+     41,
+     5
+    ],
+    "rhythm": []
+   },
+   "controls": 10,
+   "findings": [],
+   "counts": {},
+   "inspectMs": 4465,
+   "image": "phone.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 4513
+  }
+ ],
+ "readyMs": 1571,
+ "sampledMs": 13826,
+ "elapsedMs": 14749,
+ "overview": "overview.jpg"
+}

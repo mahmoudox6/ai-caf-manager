@@ -1,0 +1,119 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1788698,
+   "samples": 25,
+   "shape": {
+    "heading": [
+     62,
+     12,
+     18,
+     5
+    ],
+    "media": null,
+    "action": [
+     83,
+     13,
+     16,
+     4
+    ],
+    "rhythm": [],
+    "tones": [
+     4,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     4,
+     4,
+     3,
+     3,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "accent": null
+   },
+   "controls": 17,
+   "findings": [
+    {
+     "level": "review",
+     "code": "font",
+     "where": "page",
+     "what": "Fonts still loading. Compare with the final type."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 5293,
+   "image": "desktop.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 5481
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1789888,
+   "samples": 28,
+   "shape": {
+    "heading": [
+     4,
+     9,
+     92,
+     4
+    ],
+    "media": null,
+    "action": [
+     32,
+     39,
+     59,
+     4
+    ],
+    "rhythm": []
+   },
+   "controls": 9,
+   "findings": [
+    {
+     "level": "review",
+     "code": "narrow-data",
+     "where": "#events > div:nth-of-type(2) > div:nth-of-type(1) > table:nth-of-type(1)",
+     "what": "Keep row names beside actions. Test access to every column."
+    }
+   ],
+   "counts": {
+    "narrow-data": 1
+   },
+   "inspectMs": 4067,
+   "image": "phone.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 4119
+  }
+ ],
+ "readyMs": 1656,
+ "sampledMs": 13450,
+ "elapsedMs": 14829,
+ "overview": "overview.jpg"
+}

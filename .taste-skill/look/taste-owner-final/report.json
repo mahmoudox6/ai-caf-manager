@@ -1,0 +1,69 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1790770,
+   "samples": 43,
+   "shape": {
+    "heading": [
+     69,
+     12,
+     12,
+     5
+    ],
+    "media": null,
+    "action": [
+     37,
+     53,
+     42,
+     4
+    ],
+    "rhythm": [],
+    "tones": [
+     4,
+     3,
+     3,
+     3,
+     4,
+     4,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "accent": null
+   },
+   "controls": 21,
+   "findings": [],
+   "counts": {},
+   "inspectMs": 2589,
+   "image": "1440x900.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 2660
+  }
+ ],
+ "readyMs": 979,
+ "sampledMs": 4431,
+ "elapsedMs": 5281
+}

@@ -1,0 +1,88 @@
+{
+  "source": "demo-pos",
+  "orders": [
+    {
+      "external_id": "demo-order-001",
+      "status": "completed",
+      "opened_at": "2026-12-21T08:05:00+00:00",
+      "completed_at": "2026-12-21T08:21:00+00:00",
+      "table_id": "A1",
+      "staff_id": "staff-1",
+      "subtotal_cents": 1250,
+      "discount_cents": 0,
+      "tax_cents": 94,
+      "total_cents": 1344
+    },
+    {
+      "external_id": "demo-order-002",
+      "status": "completed",
+      "opened_at": "2026-12-21T08:12:00+00:00",
+      "completed_at": "2026-12-21T08:38:00+00:00",
+      "table_id": "A2",
+      "staff_id": "staff-2",
+      "subtotal_cents": 2450,
+      "discount_cents": 250,
+      "tax_cents": 176,
+      "total_cents": 2376
+    },
+    {
+      "external_id": "demo-order-003",
+      "status": "completed",
+      "opened_at": "2026-12-21T09:05:00+00:00",
+      "completed_at": "2026-12-21T09:19:00+00:00",
+      "table_id": "A1",
+      "staff_id": "staff-1",
+      "subtotal_cents": 1800,
+      "discount_cents": 0,
+      "tax_cents": 135,
+      "total_cents": 1935
+    },
+    {
+      "external_id": "demo-order-004",
+      "status": "canceled",
+      "opened_at": "2026-12-21T09:40:00+00:00",
+      "completed_at": null,
+      "table_id": "A3",
+      "staff_id": "staff-2",
+      "subtotal_cents": 900,
+      "discount_cents": 0,
+      "tax_cents": 68,
+      "total_cents": 968
+    }
+  ],
+  "payments": [
+    {
+      "external_id": "demo-payment-001",
+      "order_id": "demo-order-001",
+      "method": "cash",
+      "status": "captured",
+      "amount_cents": 1344,
+      "paid_at": "2026-12-21T08:21:00+00:00"
+    },
+    {
+      "external_id": "demo-payment-002",
+      "order_id": "demo-order-002",
+      "method": "card",
+      "status": "captured",
+      "amount_cents": 2376,
+      "paid_at": "2026-12-21T08:38:00+00:00"
+    },
+    {
+      "external_id": "demo-payment-003",
+      "order_id": "demo-order-003",
+      "method": "cash",
+      "status": "captured",
+      "amount_cents": 1935,
+      "paid_at": "2026-12-21T09:19:00+00:00"
+    }
+  ],
+  "refunds": [
+    {
+      "external_id": "demo-refund-001",
+      "payment_id": "demo-payment-002",
+      "status": "completed",
+      "amount_cents": 500,
+      "refunded_at": "2026-12-21T10:00:00+00:00"
+    }
+  ]
+}

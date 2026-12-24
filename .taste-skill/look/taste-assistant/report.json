@@ -1,0 +1,110 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1788698,
+   "samples": 22,
+   "shape": {
+    "heading": [
+     64,
+     12,
+     16,
+     5
+    ],
+    "media": null,
+    "action": [
+     15,
+     77,
+     52,
+     5
+    ],
+    "rhythm": [],
+    "tones": [
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "accent": null
+   },
+   "controls": 20,
+   "findings": [],
+   "counts": {},
+   "inspectMs": 5364,
+   "image": "desktop.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 5493
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1788888,
+   "samples": 11,
+   "shape": {
+    "heading": [
+     4,
+     9,
+     92,
+     4
+    ],
+    "media": null,
+    "action": [
+     8,
+     67,
+     83,
+     7
+    ],
+    "rhythm": []
+   },
+   "controls": 12,
+   "findings": [
+    {
+     "level": "review",
+     "code": "resource",
+     "where": "browser",
+     "what": "Fetch returned HTTP 500. Check the network panel."
+    }
+   ],
+   "counts": {},
+   "inspectMs": 4205,
+   "image": "phone.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 4278
+  }
+ ],
+ "readyMs": 1853,
+ "sampledMs": 12973,
+ "elapsedMs": 14057,
+ "overview": "overview.jpg"
+}

@@ -1,0 +1,113 @@
+{
+ "format": "taste-look/1",
+ "kind": "dashboard",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1789896,
+   "samples": 21,
+   "shape": {
+    "heading": [
+     62,
+     9,
+     18,
+     5
+    ],
+    "media": [
+     3,
+     49,
+     75,
+     28
+    ],
+    "action": [
+     83,
+     13,
+     16,
+     4
+    ],
+    "rhythm": [],
+    "tones": [
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "accent": null
+   },
+   "controls": 16,
+   "findings": [],
+   "counts": {},
+   "inspectMs": 2930,
+   "image": "desktop.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 3052
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 0,
+   "firstBytes": 1789885,
+   "samples": 8,
+   "shape": {
+    "heading": [
+     4,
+     9,
+     92,
+     4
+    ],
+    "media": [
+     8,
+     88,
+     83,
+     12
+    ],
+    "action": [
+     16,
+     22,
+     41,
+     5
+    ],
+    "rhythm": []
+   },
+   "controls": 8,
+   "findings": [],
+   "counts": {},
+   "inspectMs": 2218,
+   "image": "phone.jpg",
+   "frames": [
+    0
+   ],
+   "elapsedMs": 2315
+  }
+ ],
+ "readyMs": 792,
+ "sampledMs": 7193,
+ "elapsedMs": 7822,
+ "overview": "overview.jpg"
+}

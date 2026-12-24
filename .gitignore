@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+.env.*
+*.log
+database/cafe.db
+database/cafe.db-shm
+database/cafe.db-wal
+dashboard-ui/
