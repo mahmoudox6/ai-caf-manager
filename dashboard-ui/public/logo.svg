@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">AI Cafe Manager Logo</title>
+  <desc id="logo-desc">Minimalist geometric logo combining a coffee cup and restaurant plate silhouette in deep espresso brown with a vibrant teal AI spark and connected nodes on a warm cream background, paired with AI Cafe Manager typography.</desc>
+  <rect width="880" height="280" fill="#FAF6F0" />
+  <g id="brand-mark" transform="translate(76, 30)">
+    <g id="ai-motif">
+      <line x1="90" y1="74" x2="118" y2="58" stroke="#0EA5A0" stroke-width="3.5" stroke-linecap="round" />
+      <line x1="118" y1="58" x2="152" y2="44" stroke="#0EA5A0" stroke-width="3.5" stroke-linecap="round" />
+      <circle cx="90" cy="74" r="5.5" fill="#0EA5A0" />
+      <circle cx="152" cy="44" r="6.5" fill="#0EA5A0" />
+      <path d="M 118 36
+               C 119.5 50 126 56.5 140 58
+               C 126 59.5 119.5 66 118 80
+               C 116.5 66 110 59.5 96 58
+               C 110 56.5 116.5 50 118 36 Z"
+            fill="#0EA5A0" />
+    </g>
+    <g id="hospitality-vessel">
+      <path d="M 68 98
+               H 168
+               V 134
+               A 50 44 0 0 1 68 134
+               Z"
+            fill="#2B1911" />
+      <path d="M 166 110
+               H 180
+               A 16 16 0 0 1 180 142
+               H 166"
+            fill="none"
+            stroke="#2B1911"
+            stroke-width="11"
+            stroke-linecap="round"
+            stroke-linejoin="round" />
+      <path d="M 52 190 Q 118 206 184 190"
+            fill="none"
+            stroke="#2B1911"
+            stroke-width="10"
+            stroke-linecap="round" />
+    </g>
+  </g>
+  <g id="brand-wordmark" transform="translate(316, 168)">
+    <text x="0" y="0"
+          font-family="'Inter', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
+          font-size="54"
+          font-weight="700"
+          letter-spacing="-1.2"
+          fill="#2B1911">
+      <tspan fill="#0EA5A0">AI</tspan><tspan fill="#2B1911"> Cafe Manager</tspan>
+    </text>
+  </g>
+</svg>

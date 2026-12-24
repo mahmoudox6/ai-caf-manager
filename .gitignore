@@ -7,4 +7,3 @@ venv/
 database/cafe.db
 database/cafe.db-shm
 database/cafe.db-wal
-dashboard-ui/
