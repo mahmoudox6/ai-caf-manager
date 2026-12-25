@@ -5,6 +5,7 @@ import csv
 import io
 import json
 import logging
+import os
 from pathlib import Path
 from threading import Lock
 import unicodedata
@@ -1188,7 +1189,8 @@ class CafeRequestHandler(
 
 def serve(port: int = 8000) -> None:
     init_db(DB_PATH)
-    server = ThreadingHTTPServer(("127.0.0.1", port), CafeRequestHandler)
+    host = "0.0.0.0" if os.environ.get("RENDER") else "127.0.0.1"
+    server = ThreadingHTTPServer((host, port), CafeRequestHandler)
     LOGGER.info("Dashboard and API available at http://127.0.0.1:%s", port)
     try:
         server.serve_forever()
@@ -1202,7 +1204,7 @@ def main() -> None:
     import argparse
 
     parser = argparse.ArgumentParser(description="Run the local cafe dashboard.")
-    parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8000")))
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     serve(args.port)

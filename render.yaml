@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ai-cafe-backend
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m backend.server
+    healthCheckPath: /api/health
+    envVars:
+      - key: CAFE_DB_PATH
+        value: /var/data/cafe.db
+    disk:
+      name: cafe-data
+      mountPath: /var/data
+      sizeGB: 1

@@ -1,12 +1,13 @@
 from contextlib import contextmanager
 from datetime import date, datetime, timedelta
 from pathlib import Path
+import os
 import sqlite3
 from typing import Iterator
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DB_PATH = PROJECT_ROOT / "database" / "cafe.db"
+DB_PATH = Path(os.environ.get("CAFE_DB_PATH", str(PROJECT_ROOT / "database" / "cafe.db")))
 
 
 @contextmanager
